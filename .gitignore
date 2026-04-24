@@ -1,0 +1,19 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+cv/
+.venv/
+venv/
+
+# Build and tooling artifacts
+.pytest_cache/
+.mypy_cache/
+
+# OS/editor files
+.DS_Store
+.vscode/
+
+# Generated outputs
+fingerprint_output/
